@@ -32,7 +32,7 @@ header {
     padding: 10px;
     margin: 0;
     background-color: white;
-    border: 1px solid #007e7e;
+    border: 1px solid cadetblue;
     text-align: center;
 }
 
@@ -42,15 +42,15 @@ header {
 }
 
 #elixirs h2:nth-of-type(1) {
-    color: #cc3333;
+    color: orangered;
 }
 
 #elixirs h2:nth-of-type(2) {
-    color: #cc6633;
+    color: orangered;
 }
 
 #elixirs h2:nth-of-type(3) {
-    color: #cc3333;
+    color: orangered;
 }
 
 #elixirs img {
@@ -87,8 +87,8 @@ h2 {
 .color {
     margin: 30px;
     padding: 20px;
-    color: #444444;
-    background-color: #a7cece;
+    color: darkslategrey;
+    background-color: ghostwhite;
     border: 3px dotted white;
 }
 
