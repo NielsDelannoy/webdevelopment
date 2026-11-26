@@ -1,0 +1,111 @@
+
+body {
+    background-color: #eeeeee;
+    color: #444444;
+    font: 1.2em Verdana, Helvetica, Arial, sans-serif;
+    margin: 0;
+}
+
+#wrapper {
+    width: 95%;
+    margin: 0 auto;
+}
+
+header {
+    text-align: center;
+}
+
+#imgHeader {
+    width: 30%;
+    height: auto;
+}
+
+#content {
+    float: left;
+    width: 70%;
+}
+
+#elixirs {
+    float: right;
+    width: 30%;
+    box-sizing: border-box;
+    padding: 10px;
+    margin: 0;
+    background-color: white;
+    border: 1px solid #007e7e;
+    text-align: center;
+}
+
+#elixirs h1 {
+    color: #222222;
+    font-size: 150%;
+}
+
+#elixirs h2:nth-of-type(1) {
+    color: #cc3333;
+}
+
+#elixirs h2:nth-of-type(2) {
+    color: #cc6633;
+}
+
+#elixirs h2:nth-of-type(3) {
+    color: #cc3333;
+}
+
+#elixirs img {
+    display: block;
+    margin: 0 auto;
+}
+
+#elixirs p {
+    margin: 10px 5px;
+}
+
+#elixirs a {
+    color: #444444;
+    padding: 2px;
+}
+
+#elixirs a:hover {
+    background-color: brown;
+    color: white;
+}
+
+h1, h2 {
+    color: #007e7e;
+}
+
+h1 {
+    font-size: 150%;
+}
+
+h2 {
+    font-size: 130%;
+}
+
+.color {
+    margin: 30px;
+    padding: 20px;
+    color: #444444;
+    background-color: #a7cece;
+    border: 3px dotted white;
+}
+
+#guarantee {
+    font-style: italic;
+}
+
+.cd {
+    font-style: italic;
+}
+
+.artist {
+    font-weight: bold;
+}
+
+footer {
+    clear: both;
+    text-align: center;
+    font-size: 50%;
+}
