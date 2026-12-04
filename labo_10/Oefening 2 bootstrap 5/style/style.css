@@ -1,0 +1,22 @@
+body {
+    margin: 0;
+    padding: 1rem 0;
+    font-family: Arial, sans-serif;
+}
+
+.box {
+    min-height: 150px;
+    margin-bottom: 1.5rem;
+    padding: 0.5rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.licht {
+    background-color: #dcdfe7;
+}
+
+.donker {
+    background-color: #aab1b8;
+}
