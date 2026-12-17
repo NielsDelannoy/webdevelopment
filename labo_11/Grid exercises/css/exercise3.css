@@ -1,0 +1,57 @@
+.container {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    grid-template-rows: repeat(5, 1fr);
+    grid-template-areas:
+        "a . b . c"
+        ". . b . ."
+        "d d e f f"
+        ". . h . ."
+        "g . h . i";
+    gap: 8px;
+    padding: 8px;
+    background-color: cornflowerblue;
+}
+
+.block {
+    background-color: white;
+    text-align: center;
+    font-size: 14px;
+    padding: 12px 0;
+}
+
+.block1 {
+    grid-area: a;
+}
+
+.block2 {
+    grid-area: b;
+}
+
+.block3 {
+    grid-area: c;
+}
+
+.block4 {
+    grid-area: d;
+}
+
+.block5 {
+    grid-area: e;
+}
+
+.block6 {
+    grid-area: f;
+}
+
+.block7 {
+    grid-area: g;
+}
+
+.block8 {
+    grid-area: h;
+}
+
+.block9 {
+    grid-area: i;
+}
